@@ -4,7 +4,6 @@
 
 ![Unity](https://img.shields.io/badge/Unity-2022%20LTS-black?logo=unity)
 ![C#](https://img.shields.io/badge/C%23-Scripts-239120?logo=csharp)
-![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-orange)
 
 </div>
 
@@ -404,11 +403,8 @@ Imágenes de Internet:
 >
 > — Alan Kay
 
-Recursos consultados:
-
-- [Unity Learn](https://learn.unity.com/ "Cursos oficiales de Unity")
-- [Documentación de C#](https://learn.microsoft.com/es-es/dotnet/csharp/ "Documentación de C#")
-- [Guía de Mermaid](https://mermaid.js.org/ "Documentación de Mermaid")
+Link de descarga del juego en itch.io:
+[They Realized](https://dgvprogamer.itch.io/they-realized)
 
 ---
 
